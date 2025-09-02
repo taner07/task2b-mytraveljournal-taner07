@@ -1,0 +1,7 @@
+<resources>
+    <!-- app theme – i kept it simple -->
+    <style name="Theme.WishYouWereHere" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brandPrimary</item>
+        <item name="colorSecondary">@color/brandSecondary</item>
+    </style>
+</resources>

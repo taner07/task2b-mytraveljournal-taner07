@@ -1,0 +1,7 @@
+<resources>
+    <color name="brandPrimary">#1363DF</color>
+    <color name="brandSecondary">#47B5FF</color>
+    <color name="surfaceCard">#FFFFFFFF</color>
+    <color name="textPrimary">#212121</color>
+    <color name="textSecondary">#666666</color>
+</resources>

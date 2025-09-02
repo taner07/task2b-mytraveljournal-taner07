@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Wish You Were Here</string>
+    <string name="last_visited">Last visited: %1$s</string>
+    <string name="location_place">%1$s</string>
+    <string name="visited_before">Visited before</string>
+    <string name="rating_label">Rating</string>
+    <string name="open_details">Open details</string>
+</resources>
