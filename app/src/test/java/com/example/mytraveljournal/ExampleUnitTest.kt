@@ -1,4 +1,4 @@
-package com.example.wishyouwerehere
+package com.example.mytraveljournal
 
 import org.junit.Test
 
